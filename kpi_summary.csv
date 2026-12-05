@@ -1,0 +1,14 @@
+metric,value,unit,context
+Total Service Requests,3655759,requests,All NYC 311 service requests recorded during 2025.
+Top Complaint Type,ILLEGAL PARKING,category,Most frequent normalized complaint category.
+Top Complaint Requests,577257,requests,ILLEGAL PARKING requests during 2025.
+Top Complaint Share,15.79,percent,Share of all 2025 requests represented by ILLEGAL PARKING.
+Highest Volume Borough,BROOKLYN,borough,Borough with the highest recorded request volume.
+Highest Borough Requests,1078420,requests,Requests recorded in Brooklyn during 2025.
+Highest Borough Share,29.5,percent,Share of all 2025 requests recorded in Brooklyn.
+Closed Status Share,98.58,percent,Share marked CLOSED at data extraction; this is not a measure of resolution speed.
+Valid Resolution Records,3600536,records,Records with valid chronological creation and closure dates.
+Resolved Within 24 Hours,62.23,percent,Share of valid resolution records with elapsed time under 24 hours.
+Resolved Within 7 Days,84.03,percent,Share of valid resolution records with elapsed time under 7 days.
+Missing Closure Dates,54307,records,Records without a recorded closure date.
+Invalid Date Sequences,916,records,Records where the closure date precedes the creation date.

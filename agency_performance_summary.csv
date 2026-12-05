@@ -1,0 +1,16 @@
+agency,agency_name,total_requests,missing_closure_dates,invalid_date_sequences,valid_resolution_records,average_resolution_hours,median_resolution_hours,valid_resolution_percentage
+NYPD,New York City Police Department,1717594,0,68,1717526,2.96,1.26,100.0
+HPD,Department of Housing Preservation and Development,774590,3064,0,771526,368.78,79.19,99.6
+DSNY,Department of Sanitation,326780,3147,7,323626,89.82,32.73,99.03
+DOT,Department of Transportation,212103,4981,835,206287,250.09,46.35,97.26
+DEP,Department of Environmental Protection,197805,3036,6,194763,96.55,21.58,98.46
+DPR,Department of Parks and Recreation,110855,15096,0,95759,1297.19,215.56,86.38
+DOB,Department of Buildings,103068,0,0,103068,1382.49,283.1,100.0
+DOHMH,Department of Health and Mental Hygiene,83396,3577,0,79819,497.86,24.15,95.71
+DHS,Department of Homeless Services,51449,5993,0,45456,111.91,8.06,88.35
+TLC,Taxi and Limousine Commission,36225,5956,0,30269,2440.36,1680.23,83.56
+EDC,Economic Development Corporation,20554,9434,0,11120,7320.47,7890.22,54.1
+DCWP,Department of Consumer and Worker Protection,18278,13,0,18265,371.84,99.18,99.93
+DOE,Department of Education,1737,0,0,1737,2851.46,1317.2,100.0
+OOS,Office of the Sheriff,1111,0,0,1111,973.2,1008.25,100.0
+OTI,Office of Technology and Innovation,214,10,0,204,413.05,355.42,95.33

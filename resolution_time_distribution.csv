@@ -1,0 +1,7 @@
+resolution_time_range,request_count,percentage_of_valid_requests,cumulative_percentage
+Under 1 hour,873912,24.27,24.27
+1 to under 24 hours,1366878,37.96,62.23
+1 to under 7 days,784871,21.8,84.03
+7 to under 30 days,311335,8.65,92.68
+30 to under 90 days,159031,4.42,97.1
+90 days or more,104509,2.9,100.0
